@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">BishnoiTV devotional landscape artwork</title>
+  <desc id="desc">A respectful sunrise scene with khejri trees, a simple temple silhouette, gathering space, and warm cultural motifs.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f9cf7a"/>
+      <stop offset="0.48" stop-color="#f5f0d6"/>
+      <stop offset="1" stop-color="#b9d9b1"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" x2="1">
+      <stop offset="0" stop-color="#376946"/>
+      <stop offset="1" stop-color="#8eaa63"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="36%" r="28%">
+      <stop offset="0" stop-color="#fff8c9"/>
+      <stop offset="0.52" stop-color="#f4a949"/>
+      <stop offset="1" stop-color="#f4a949" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="820" fill="url(#sky)"/>
+  <circle cx="760" cy="210" r="210" fill="url(#sun)" opacity=".85"/>
+  <path d="M0 490 C180 430 315 462 485 432 C690 395 810 405 1008 368 C1164 340 1275 350 1400 315 L1400 820 L0 820 Z" fill="#779a62" opacity=".72"/>
+  <path d="M0 565 C240 505 410 558 635 514 C865 468 1070 510 1400 450 L1400 820 L0 820 Z" fill="url(#field)"/>
+  <path d="M0 680 C230 626 428 650 646 610 C904 562 1120 598 1400 540 L1400 820 L0 820 Z" fill="#253f32"/>
+  <g opacity=".94">
+    <path d="M965 451 L965 333 L999 333 L999 451 Z" fill="#85562f"/>
+    <path d="M932 451 L1032 451 L1010 388 L954 388 Z" fill="#b96c35"/>
+    <path d="M982 282 L1038 388 L927 388 Z" fill="#db8a37"/>
+    <path d="M982 252 C1000 274 1008 296 1007 323 C991 314 974 314 957 323 C956 296 964 274 982 252 Z" fill="#7f4b2a"/>
+    <circle cx="982" cy="421" r="16" fill="#f5f0d6"/>
+  </g>
+  <g fill="#244833">
+    <path d="M205 626 C235 545 206 500 246 454 C285 502 245 546 281 624 Z"/>
+    <path d="M154 530 C190 442 250 462 261 500 C230 491 204 509 185 550 Z"/>
+    <path d="M251 506 C286 420 354 438 370 486 C330 478 303 503 281 552 Z"/>
+    <path d="M181 458 C195 388 255 385 286 430 C249 423 222 438 200 480 Z"/>
+    <rect x="240" y="504" width="16" height="140" rx="8"/>
+    <path d="M1185 582 C1216 508 1195 468 1230 425 C1268 472 1229 514 1262 580 Z"/>
+    <path d="M1142 500 C1174 430 1228 444 1240 478 C1212 472 1187 487 1169 522 Z"/>
+    <path d="M1234 478 C1267 404 1329 421 1342 462 C1309 456 1282 477 1263 520 Z"/>
+    <rect x="1224" y="482" width="15" height="118" rx="8"/>
+  </g>
+  <g fill="#f5f0d6" opacity=".72">
+    <circle cx="410" cy="650" r="17"/>
+    <circle cx="447" cy="633" r="15"/>
+    <circle cx="484" cy="650" r="17"/>
+    <path d="M394 668 C424 692 470 693 501 668 L501 708 L394 708 Z"/>
+  </g>
+  <path d="M0 722 C190 690 395 716 590 688 C850 650 1124 688 1400 640 L1400 820 L0 820 Z" fill="#1f332a" opacity=".82"/>
+</svg>

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BishnoiTV - Bishnoi Samaj News, Bhajan, Sabadwani, Live Darshan">
+  <title>BishnoiTV</title>
+  <link rel="preconnect" href="https://www.youtube.com">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <span>ॐ गुरु जम्भेश्वराय नमः</span>
+    <span>WhatsApp: <a data-whatsapp href="#">Loading</a></span>
+    <span>News & Advertisement: <a data-email href="#">Loading</a></span>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home">
+        <img class="brand-logo" src="assets/logo-avatar.png" alt="BishnoiTV logo">
+        <span><span data-site-name>BishnoiTV</span><small data-site-domain>bishnoitv.in</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="#live">Live</a>
+        <a href="#bhajan">Bhajan</a>
+        <a href="#sabadwani">Sabadwani</a>
+        <a href="#news">News</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#events">Events</a>
+        <a href="#about">About</a>
+        <a class="btn primary" href="admin.html">Admin Panel</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span>Bishnoi Samaj Digital Platform</div>
+          <h1 data-site-name>BishnoiTV</h1>
+          <p data-site-tagline>बिश्नोई समाज, भजन, सबदवाणी और धार्मिक कार्यक्रम</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#live">Live Darshan देखें</a>
+            <a class="btn green" href="#bhajan">भजन Lyrics पढ़ें</a>
+            <a class="btn" href="admin.html">Content Edit करें</a>
+          </div>
+        </div>
+        <figure class="hero-portrait">
+          <img src="assets/jambheshwar-bhagwan-web.jpg" alt="Guru Jambheshwar Bhagwan">
+        </figure>
+      </div>
+    </section>
+
+    <section id="live" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Live Darshan / Live Katha</h2>
+            <p>Admin Panel में YouTube live या playlist embed URL बदलकर live program तुरंत दिखाएं।</p>
+          </div>
+        </div>
+        <div class="live-layout">
+          <article class="card">
+            <iframe id="liveFrame" class="video-frame" title="Live Darshan and Live Katha" allowfullscreen></iframe>
+          </article>
+          <aside id="santVani" class="card vani">Loading</aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Latest Videos</h2>
+            <p>YouTube playlist embed से latest videos auto-sync style में दिखते हैं। Playlist URL admin panel से बदलें।</p>
+          </div>
+        </div>
+        <iframe id="latestVideosFrame" class="video-frame" title="Latest BishnoiTV videos" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="bhajan" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Bhajan Lyrics</h2>
+            <p>जाम्भाणी भजन, audio link, lyrics और download option.</p>
+          </div>
+        </div>
+        <div class="search-row">
+          <input id="bhajanSearch" type="search" placeholder="भजन खोजें...">
+        </div>
+        <div id="trendingBhajan" class="grid three"></div>
+        <div id="bhajanList" class="grid two" style="margin-top:18px"></div>
+      </div>
+    </section>
+
+    <section id="sabadwani" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>सबदवाणी</h2>
+            <p>पूर्ण संग्रह, अध्याय अनुसार search और bookmark सुविधा।</p>
+          </div>
+        </div>
+        <div class="search-row">
+          <input id="sabadSearch" type="search" placeholder="Keyword या अध्याय खोजें...">
+        </div>
+        <div id="sabadwaniList" class="grid two"></div>
+      </div>
+    </section>
+
+    <section id="news" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Bishnoi Samaj News</h2>
+            <p>ताज़ा खबरें, कार्यक्रम रिपोर्ट, संत प्रवचन समाचार और फोटो सहित news posts.</p>
+          </div>
+        </div>
+        <div id="latestNews" class="grid three"></div>
+        <div id="newsList" class="grid two" style="margin-top:18px"></div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Photo Gallery</h2>
+            <p>जागरण, कथा, संस्कार शिविर और सामाजिक कार्यक्रम की फोटो gallery.</p>
+          </div>
+        </div>
+        <div id="galleryList" class="grid three"></div>
+      </div>
+    </section>
+
+    <section id="videos" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Video Gallery</h2>
+            <p>Bhajan videos, pravachan videos और live program archive.</p>
+          </div>
+        </div>
+        <div id="videoList" class="grid three"></div>
+      </div>
+    </section>
+
+    <section id="pravachan" class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Sant Pravachan</h2>
+            <p>संत राजूराम जी महाराज, स्वामी सच्चिदानंद आचार्य जी और अन्य संतों के प्रवचन।</p>
+          </div>
+        </div>
+        <div id="saintList" class="grid three"></div>
+      </div>
+    </section>
+
+    <section id="events" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Event Calendar</h2>
+            <p>आगामी जागरण, संस्कार शिविर और सामाजिक कार्यक्रम।</p>
+          </div>
+        </div>
+        <div id="upcomingEvents" class="grid three"></div>
+      </div>
+    </section>
+
+    <section id="downloads" class="section alt">
+      <div class="wrap grid two">
+        <article class="card">
+          <h2>Downloads</h2>
+          <ul id="downloadList" class="download-list"></ul>
+        </article>
+        <article id="about" class="card">
+          <h2>About Bishnoi Samaj</h2>
+          <p>गुरु जम्भेश्वर भगवान के आदर्श, 29 नियम, जीव दया, प्रकृति रक्षा और समाज सेवा बिश्नोई परंपरा की प्रेरणा हैं।</p>
+          <h3>29 नियम</h3>
+          <ol id="rules29" class="rules-list"></ol>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap grid two">
+        <article class="card">
+          <h2>Contact & Advertisement</h2>
+          <p>WhatsApp Contact: <a data-whatsapp href="#">Loading</a></p>
+          <p>Email: <a data-email href="#">Loading</a></p>
+          <p class="notice">News भेजने, photo/video share करने या advertisement inquiry के लिए ऊपर दिए संपर्क का उपयोग करें।</p>
+        </article>
+        <article class="card">
+          <h2>भविष्य में</h2>
+          <p>Android App, E-Paper News Section, Bishnoi Samaj Directory, Online Donation System और Member Registration के लिए structure ready रखा गया है।</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div>
+        <img class="footer-logo" src="assets/logo-avatar.png" alt="BishnoiTV logo">
+        <h3 data-site-name>BishnoiTV</h3>
+        <p data-site-tagline></p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <p><a href="#bhajan">Bhajan Lyrics</a><br><a href="#sabadwani">Sabadwani</a><br><a href="#news">News</a></p>
+      </div>
+      <div>
+        <h3>Admin</h3>
+        <p><a href="admin.html">Add/Edit/Delete Content</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

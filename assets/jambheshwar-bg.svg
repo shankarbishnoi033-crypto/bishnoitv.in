@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Guru Jambheshwar Bhagwan inspired devotional background</title>
+  <desc id="desc">A respectful devotional background with a saintly silhouette, radiant sun, khejri tree forms, and desert-green landscape motifs.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe0a3"/>
+      <stop offset=".45" stop-color="#fff7df"/>
+      <stop offset="1" stop-color="#d8e8c2"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="33%" r="30%">
+      <stop offset="0" stop-color="#fff7bd"/>
+      <stop offset=".45" stop-color="#e79933" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#e79933" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="robe" x1="0" x2="1">
+      <stop offset="0" stop-color="#8b4c21"/>
+      <stop offset="1" stop-color="#d9862e"/>
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="820" cy="290" r="250" fill="url(#halo)"/>
+  <g opacity=".18" stroke="#9b6b27" stroke-width="2" fill="none">
+    <circle cx="820" cy="290" r="105"/>
+    <circle cx="820" cy="290" r="145"/>
+    <circle cx="820" cy="290" r="185"/>
+    <path d="M820 80v420M610 290h420M670 140l300 300M970 140L670 440"/>
+  </g>
+  <path d="M0 610 C220 545 410 585 610 535 C820 482 990 530 1190 490 C1360 455 1490 465 1600 430 L1600 900 L0 900 Z" fill="#7fa462" opacity=".75"/>
+  <path d="M0 690 C245 626 445 660 690 612 C935 564 1170 620 1600 552 L1600 900 L0 900 Z" fill="#27593f"/>
+  <g transform="translate(700 250)" opacity=".92">
+    <circle cx="120" cy="54" r="48" fill="#6b351d"/>
+    <path d="M74 115 C48 152 34 216 20 310 L222 310 C205 212 192 154 166 115 C140 137 101 137 74 115 Z" fill="url(#robe)"/>
+    <path d="M63 102 C93 134 147 134 177 102 C158 170 82 170 63 102 Z" fill="#fff2c7" opacity=".62"/>
+    <path d="M30 310 C18 350 16 386 21 424 L219 424 C224 386 220 350 210 310 Z" fill="#74411f"/>
+    <path d="M67 424 L174 424 L193 520 L48 520 Z" fill="#5b321e"/>
+    <ellipse cx="120" cy="532" rx="132" ry="28" fill="#183429" opacity=".28" filter="url(#blur)"/>
+  </g>
+  <g fill="#244833" opacity=".86">
+    <path d="M255 655 C290 566 258 515 304 466 C350 520 300 569 342 653 Z"/>
+    <path d="M190 545 C233 452 304 474 316 514 C280 505 248 526 226 568 Z"/>
+    <path d="M312 516 C352 425 430 446 447 493 C404 486 370 512 342 566 Z"/>
+    <rect x="298" y="518" width="18" height="165" rx="9"/>
+    <path d="M1265 635 C1299 558 1275 516 1314 471 C1356 520 1315 565 1351 633 Z"/>
+    <path d="M1215 545 C1249 472 1306 487 1320 522 C1290 516 1263 532 1244 570 Z"/>
+    <rect x="1307" y="522" width="17" height="130" rx="8"/>
+  </g>
+</svg>

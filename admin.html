@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BishnoiTV Admin Panel</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <main class="admin-shell">
+    <aside class="admin-side">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/logo-avatar.png" alt="BishnoiTV logo">
+        <span>BishnoiTV<small>Admin Panel</small></span>
+      </a>
+      <div class="tools">
+        <button id="saveAll" class="btn green">Save</button>
+        <button id="exportData" class="btn">Export Backup</button>
+        <button id="importData" class="btn">Import Backup</button>
+        <button id="resetData" class="btn danger">Reset</button>
+        <input id="importFile" type="file" accept="application/json" hidden>
+      </div>
+      <p id="status" class="success-note"></p>
+      <nav id="adminNav"></nav>
+      <p class="notice">Static admin है: edits इस browser में save होंगे। Hosting पर publish करने के लिए Export Backup रखें या backend/CMS connect करें।</p>
+    </aside>
+    <section class="admin-main">
+      <div class="section-head">
+        <div>
+          <h1>Admin Panel</h1>
+          <p>News, bhajan lyrics, sabadwani, photos, videos, events, SEO और users edit करें।</p>
+        </div>
+        <a class="btn primary" href="index.html">View Website</a>
+      </div>
+      <div id="editor"></div>
+      <p class="notice">Tip: अगर पुराना video दिख रहा है, Admin Panel में YouTube Links खोलें, नया link paste करें और Save दबाएं. पुराने sample data को हटाने के लिए Reset भी कर सकते हैं.</p>
+    </section>
+  </main>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/admin.js"></script>
+</body>
+</html>
